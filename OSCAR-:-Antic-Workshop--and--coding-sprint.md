@@ -38,7 +38,7 @@ Depending on interest of participants, we may also cover:
 
 ## Organisers
 
-* Claus Fieker
+* Claus Fieker (PI)
 * Tommy Hofmann
 * Bill Hart
 
