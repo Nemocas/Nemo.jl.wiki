@@ -14,22 +14,6 @@ TU Kaiserslautern, Germany
 
 Please send an email to goodwillhart@googlemail.com to register. Everyone is welcome to attend (max. capacity of 20)
 
-## Organisers
-
-Claus Fieker
-Tommy Hofmann
-Bill Hart
-
-## Confirmed participants
-
-Tommy Hofmann (Kaiserslautern)
-Bill Hart (Kaiserslautern)
-Daniel Schultz (Kaiserslautern)
-Fredrik Johansson (Bordeaux)
-Luca de Feo (Université de Versailles)
-Jean Kiefer (??)
-Sebastian Gutsche (Siegen)
-
 ## Topics
 
 * \bar{Q} and embeddings of number fields in Antic
@@ -50,3 +34,19 @@ Depending on interest of participants, we may also cover:
 * Fredrik Johansson : TBA
 * Luca de Feo : \bar{Fp} in Nemo (possible approaches)
 * Jean Kiefer : Isogeny based cryptography in Nemo
+
+## Organisers
+
+* Claus Fieker
+* Tommy Hofmann
+* Bill Hart
+
+## Confirmed participants
+
+* Tommy Hofmann (Kaiserslautern)
+* Bill Hart (Kaiserslautern)
+* Daniel Schultz (Kaiserslautern)
+* Fredrik Johansson (Bordeaux)
+* Luca de Feo (Université de Versailles)
+* Jean Kiefer (??)
+* Sebastian Gutsche (Siegen)
