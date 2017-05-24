@@ -19,6 +19,7 @@ Please send an email to goodwillhart@googlemail.com to register. Everyone is wel
 * \bar{Q} and embeddings of number fields in Antic
 * algorithms for sparse linear algebra
 * \bar{Fp} in Antic
+* real/complex root isolation
 
 Depending on interest of participants, we may also cover:
 
@@ -46,6 +47,7 @@ Depending on interest of participants, we may also cover:
 * Tommy Hofmann (Kaiserslautern)
 * Bill Hart (Kaiserslautern)
 * Daniel Schultz (Kaiserslautern)
+* Rémi Imbach (Kaiserslautern)
 * Fredrik Johansson (Bordeaux)
 * Luca de Feo (Université de Versailles)
 * Jean Kiefer (??)
