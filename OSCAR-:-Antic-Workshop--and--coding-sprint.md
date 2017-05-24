@@ -1,6 +1,6 @@
 The OSCAR : Antic workshop aims to begin work on number theory in the new computer algebra system, OSCAR (Open Source Computer Algebra Resource), that we are developing. 
 
-Antic is the component of OSCAR that includes [Hecke.jl](https://github.com/thofma/Hecke.jl), Nemo.jl and the Flint and Antic C libraries and their dependencies.
+Antic is the component of OSCAR that includes [Hecke.jl](https://github.com/thofma/Hecke.jl), [Nemo.jl](http://nemocas.org/) and the [Flint](http://flintlib.org/) and [Antic](https://github.com/wbhart/antic) C libraries and their dependencies.
 
 ## When?
 
