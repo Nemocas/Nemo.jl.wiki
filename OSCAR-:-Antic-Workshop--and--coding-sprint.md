@@ -50,5 +50,5 @@ Depending on interest of participants, we may also cover:
 * Rémi Imbach (Kaiserslautern)
 * Fredrik Johansson (Bordeaux)
 * Luca de Feo (Université de Versailles)
-* Jean Kiefer (??)
+* Jean Kieffer (ENS Paris)
 * Sebastian Gutsche (Siegen)
