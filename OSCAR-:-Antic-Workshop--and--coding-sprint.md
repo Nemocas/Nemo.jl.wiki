@@ -49,6 +49,6 @@ Depending on interest of participants, we may also cover:
 * Daniel Schultz (Kaiserslautern)
 * Rémi Imbach (Kaiserslautern)
 * Fredrik Johansson (Bordeaux)
-* Luca de Feo (Université de Versailles)
+* Luca De Feo (Université de Versailles)
 * Jean Kieffer (ENS Paris)
 * Sebastian Gutsche (Siegen)
