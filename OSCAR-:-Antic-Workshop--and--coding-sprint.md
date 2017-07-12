@@ -52,3 +52,4 @@ Depending on interest of participants, we may also cover:
 * Luca De Feo (Université de Versailles)
 * Jean Kieffer (ENS Paris)
 * Sebastian Gutsche (Siegen)
+* Dima Pasechnik
