@@ -30,7 +30,7 @@ Depending on interest of participants, we may also cover:
 
 ## Talks
 
-* Tommy Hoffmann : Fundamental algorithms in Hecke
+* Tommy Hofmann : Fundamental algorithms in Hecke
 * Bill Hart : Fundamental algorithms in Nemo
 * Fredrik Johansson : TBA
 * Luca De Feo : \bar{Fp} in Nemo (possible approaches)
