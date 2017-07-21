@@ -53,3 +53,4 @@ Depending on interest of participants, we may also cover:
 * Jean Kieffer (ENS Paris)
 * Sebastian Gutsche (Siegen)
 * Dima Pasechnik
+* Thomas Breuer
