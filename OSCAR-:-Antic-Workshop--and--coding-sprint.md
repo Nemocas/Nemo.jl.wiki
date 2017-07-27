@@ -32,7 +32,7 @@ Depending on interest of participants, we may also cover:
 
 * Tommy Hofmann : Fundamental algorithms in Hecke
 * Bill Hart : Fundamental algorithms in Nemo
-* Fredrik Johansson : TBA
+* Fredrik Johansson : Fundamental algorithms in Arb
 * Luca De Feo : \bar{Fp} in Nemo (possible approaches)
 * Jean Kiefer : Isogeny based cryptography in Nemo
 
