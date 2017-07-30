@@ -6,9 +6,13 @@ Antic is the component of OSCAR that includes [Hecke.jl](https://github.com/thof
 
 July 31st - August 4th immediately after ISSAC 2017
 
+First talk is at 11am on Monday.
+
 ## Where?
 
 TU Kaiserslautern, Germany
+
+Building 48, room 436.
 
 ## Registration
 
