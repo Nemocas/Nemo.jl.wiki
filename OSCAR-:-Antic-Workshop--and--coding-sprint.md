@@ -58,5 +58,5 @@ All talks are in building 48, room 436
 * Luca De Feo (Université de Versailles)
 * Jean Kieffer (ENS Paris)
 * Sebastian Gutsche (Siegen)
-* Dima Pasechnik
-* Thomas Breuer
+* Dima Pasechnik (Oxford)
+* Thomas Breuer (Aachen)
