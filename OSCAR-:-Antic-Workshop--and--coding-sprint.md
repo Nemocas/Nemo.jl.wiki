@@ -36,10 +36,10 @@ Depending on interest of participants, we may also cover:
 
 All talks are in building 48, room 436
 
-* Bill Hart : Fundamental algorithms in Nemo -- Monday 11 am
+* Bill Hart : Fundamental algorithms in Nemo -- Monday 11 am [slides](Nemo-talk.pdf)
 * Luca De Feo : \bar{Fp} in Nemo (possible approaches) -- Tuesday 10:30
-* Fredrik Johansson : Fundamental algorithms in Arb -- Wednesday 10:30
-* Jean Kiefer : Isogeny based cryptography in Nemo -- Thursday 10:30
+* Fredrik Johansson : Fundamental algorithms in Arb -- Wednesday 10:30 [slides](Arb-talk.pdf)
+* Jean Kieffer : Isogeny based cryptography in Nemo -- Thursday 10:30 [slides](EllipticCurves-talk.pdf)
 * Tommy Hofmann : Fundamental algorithms in Hecke -- Friday 10:30
 
 ## Organisers
